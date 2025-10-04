@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arian\\Downloads\\HorizoFutureVest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\simulationmacroindicator\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\controllers\\simulationmacroindicatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\entities\\simulationmacroindicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\returnrateconfig\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\iservices\\isimulationmacroindicatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\services\\simulationmacroindicatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\simulationmacroindicator\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\simulationmacroindicator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\ranking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\controllers\\rankingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\services\\rankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\iservices\\irankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\interfaces\\irankingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\services\\rankingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\dto\\rankingcountrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\dto\\rankingfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\dto\\rankingitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\dto\\rankingresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182B3B37-DD14-708D-B85E-85B6E10C6351}|..\\Aplication\\Aplication.csproj|c:\\users\\arian\\downloads\\aplication\\viewmodel\\rankingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A9DAF0-8B37-D6A0-B866-140486053517}|..\\FutureVest\\FutureVest.csproj|c:\\users\\arian\\downloads\\futurevest\\views\\countryindicator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\entities\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\entities\\countryindicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\entities\\macroindicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66084A6B-26A3-4CEF-A456-00E192D786D3}|..\\Persistence\\Persistence.csproj|c:\\users\\arian\\downloads\\persistence\\entities\\returnrateconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\ReturnRateConfig\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\ReturnRateConfig\\Index.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\ReturnRateConfig\\Index.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\ReturnRateConfig\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T00:19:04.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISimulationMacroIndicatorService.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Iservices\\ISimulationMacroIndicatorService.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Iservices\\ISimulationMacroIndicatorService.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Iservices\\ISimulationMacroIndicatorService.cs",
+              "RelativeToolTip": "..\\Aplication\\Iservices\\ISimulationMacroIndicatorService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T00:17:09.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimulationMacroIndicatorService.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\services\\SimulationMacroIndicatorService.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\services\\SimulationMacroIndicatorService.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\services\\SimulationMacroIndicatorService.cs",
+              "RelativeToolTip": "..\\Aplication\\services\\SimulationMacroIndicatorService.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAcwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T00:17:01.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimulationMacroIndicatorController.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Controllers\\SimulationMacroIndicatorController.cs",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Controllers\\SimulationMacroIndicatorController.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Controllers\\SimulationMacroIndicatorController.cs",
+              "RelativeToolTip": "..\\FutureVest\\Controllers\\SimulationMacroIndicatorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T00:16:43.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Edit.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Edit.cshtml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAcwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T00:15:56.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RankingCountryDto.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingCountryDto.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Dto\\RankingCountryDto.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingCountryDto.cs",
+              "RelativeToolTip": "..\\Aplication\\Dto\\RankingCountryDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:59:13.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RankingFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingFilterDto.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Dto\\RankingFilterDto.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingFilterDto.cs",
+              "RelativeToolTip": "..\\Aplication\\Dto\\RankingFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:59:07.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RankingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\ViewModel\\RankingViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\ViewModel\\RankingViewModel.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\ViewModel\\RankingViewModel.cs",
+              "RelativeToolTip": "..\\Aplication\\ViewModel\\RankingViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:58:26.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RankingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Services\\RankingRepository.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Services\\RankingRepository.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Services\\RankingRepository.cs",
+              "RelativeToolTip": "..\\Persistence\\Services\\RankingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:43:00.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRankingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Interfaces\\IRankingRepository.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Interfaces\\IRankingRepository.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Interfaces\\IRankingRepository.cs",
+              "RelativeToolTip": "..\\Persistence\\Interfaces\\IRankingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:42:41.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\Ranking\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\Ranking\\Index.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\Ranking\\Index.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\Ranking\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T23:37:07.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RankingService.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\services\\RankingService.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\services\\RankingService.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\services\\RankingService.cs",
+              "RelativeToolTip": "..\\Aplication\\services\\RankingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:29:58.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRankingService.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Iservices\\IRankingService.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Iservices\\IRankingService.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Iservices\\IRankingService.cs",
+              "RelativeToolTip": "..\\Aplication\\Iservices\\IRankingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:29:50.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RankingItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingItemDto.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Dto\\RankingItemDto.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingItemDto.cs",
+              "RelativeToolTip": "..\\Aplication\\Dto\\RankingItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:29:35.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RankingResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingResultDto.cs",
+              "RelativeDocumentMoniker": "..\\Aplication\\Dto\\RankingResultDto.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Aplication\\Dto\\RankingResultDto.cs",
+              "RelativeToolTip": "..\\Aplication\\Dto\\RankingResultDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:14:46.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RankingController.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Controllers\\RankingController.cs",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Controllers\\RankingController.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Controllers\\RankingController.cs",
+              "RelativeToolTip": "..\\FutureVest\\Controllers\\RankingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T23:12:21.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\CountryIndicator\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\CountryIndicator\\Index.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\CountryIndicator\\Index.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\CountryIndicator\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T23:06:42.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Index.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Index.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Index.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwF8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T23:04:36.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Create.cshtml",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\FutureVest\\Views\\SimulationMacroIndicator\\Create.cshtml",
+              "RelativeToolTip": "..\\FutureVest\\Views\\SimulationMacroIndicator\\Create.cshtml",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAQwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T23:01:44.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\Country.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Entities\\Country.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\Country.cs",
+              "RelativeToolTip": "..\\Persistence\\Entities\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:56:42.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CountryIndicator.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\CountryIndicator.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Entities\\CountryIndicator.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\CountryIndicator.cs",
+              "RelativeToolTip": "..\\Persistence\\Entities\\CountryIndicator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:56:41.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MacroIndicator.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\MacroIndicator.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Entities\\MacroIndicator.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\MacroIndicator.cs",
+              "RelativeToolTip": "..\\Persistence\\Entities\\MacroIndicator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:56:39.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReturnRateConfig.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\ReturnRateConfig.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Entities\\ReturnRateConfig.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\ReturnRateConfig.cs",
+              "RelativeToolTip": "..\\Persistence\\Entities\\ReturnRateConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:56:38.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimulationMacroIndicator.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\SimulationMacroIndicator.cs",
+              "RelativeDocumentMoniker": "..\\Persistence\\Entities\\SimulationMacroIndicator.cs",
+              "ToolTip": "C:\\Users\\arian\\Downloads\\Persistence\\Entities\\SimulationMacroIndicator.cs",
+              "RelativeToolTip": "..\\Persistence\\Entities\\SimulationMacroIndicator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:56:37.673Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

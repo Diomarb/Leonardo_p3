@@ -1,0 +1,9 @@
+# Archivos de Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.zip
+
+# Archivos de configuración local
+appsettings.Development.json
